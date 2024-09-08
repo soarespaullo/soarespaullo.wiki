@@ -1,1 +1,0 @@
-https://raw.githubusercontent.com/soarespaullo/soarespaullo/output/github-contribution-grid-snake.svg
